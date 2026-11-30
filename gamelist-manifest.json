@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-11-28T15:16:55.274500+00:00",
+  "updated_at_utc": "2026-11-30T18:47:25.342078+00:00",
   "source": "vrsrc.fyi",
   "api_url": "https://vrsrc.fyi/api/games",
   "output_file": "VRP-GameList.txt",
-  "game_count": 2802,
-  "api_total_count": 37805,
+  "game_count": 2807,
+  "api_total_count": 37857,
   "adult_filtered_count": 7,
   "skipped_package_count": 16,
-  "content_sha256": "a686fd3884309c580235a40e471b5db61eb688fb247db8e91713e5578d5a26fe",
-  "file_size_bytes": 325903,
+  "content_sha256": "ad35ace01f8646ae388f0e3e66937d1b3f82c76aec9cfe8f12d57f4dadbb540b",
+  "file_size_bytes": 326496,
   "format": {
     "delimiter": ";",
     "columns": [
