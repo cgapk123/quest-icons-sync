@@ -916,7 +916,7 @@
     "rating_average": null,
     "sort": "helpful",
     "pages_fetched": 0,
-    "updated_at": "2026-12-03T03:31:17Z"
+    "updated_at": "2026-12-04T05:01:14Z"
   },
   ".com.WheyWorldStudios.ShootDash": {
     "app_id": "34246",
@@ -926,7 +926,7 @@
     "rating_average": null,
     "sort": "helpful",
     "pages_fetched": 0,
-    "updated_at": "2026-12-03T03:31:20Z"
+    "updated_at": "2026-12-04T05:01:18Z"
   },
   ".com.biswagames.rf": {
     "app_id": "45592",
@@ -936,7 +936,7 @@
     "rating_average": null,
     "sort": "helpful",
     "pages_fetched": 0,
-    "updated_at": "2026-12-03T03:31:24Z"
+    "updated_at": "2026-12-04T05:01:22Z"
   },
   ".comSkyDronesTeam.SkyDronesVR": {
     "app_id": "44734",
@@ -946,7 +946,7 @@
     "rating_average": null,
     "sort": "helpful",
     "pages_fetched": 0,
-    "updated_at": "2026-12-03T03:31:28Z"
+    "updated_at": "2026-12-04T05:01:25Z"
   },
   "0.0.952": {
     "app_id": "14144",
@@ -236747,5 +236747,85 @@
     "sort": "helpful",
     "pages_fetched": 0,
     "updated_at": "2026-12-03T03:33:23Z"
+  },
+  "com.LinguaQuest.LinguaQuest": {
+    "app_id": "64874",
+    "status": "unavailable",
+    "review_count": 0,
+    "store_review_count": null,
+    "rating_average": null,
+    "sort": "helpful",
+    "pages_fetched": 0,
+    "updated_at": "2026-12-04T05:01:30Z"
+  },
+  "com.MDRNgamesINC.StreetsofMiami": {
+    "app_id": "8317448311697011",
+    "status": "ok",
+    "review_count": 2,
+    "store_review_count": 2,
+    "rating_average": 4,
+    "sort": "helpful",
+    "pages_fetched": 1,
+    "updated_at": "2026-12-04T05:01:38Z"
+  },
+  "com.NewFolderGames.IAmRacer": {
+    "app_id": "34040430692222572",
+    "status": "no_reviews",
+    "review_count": 0,
+    "store_review_count": 1,
+    "rating_average": 5,
+    "sort": "helpful",
+    "pages_fetched": 1,
+    "updated_at": "2026-12-04T05:01:46Z"
+  },
+  "com.Roguesun.TinHearts": {
+    "app_id": "3187602128010678",
+    "status": "no_reviews",
+    "review_count": 0,
+    "store_review_count": 2,
+    "rating_average": 5,
+    "sort": "helpful",
+    "pages_fetched": 1,
+    "updated_at": "2026-12-04T05:01:53Z"
+  },
+  "com.SinnStudio.Mayhem": {
+    "app_id": "2743299846044988",
+    "status": "no_reviews",
+    "review_count": 0,
+    "store_review_count": 0,
+    "rating_average": null,
+    "sort": "helpful",
+    "pages_fetched": 0,
+    "updated_at": "2026-12-04T05:01:58Z"
+  },
+  "com.rumblesushi.ssr": {
+    "app_id": "32662762526670911",
+    "status": "no_reviews",
+    "review_count": 0,
+    "store_review_count": 3,
+    "rating_average": 3.6666666666667,
+    "sort": "helpful",
+    "pages_fetched": 1,
+    "updated_at": "2026-12-04T05:02:05Z"
+  },
+  "io.ARVORE.FabulaRasa": {
+    "app_id": "28137167865974409",
+    "status": "ok",
+    "review_count": 5,
+    "store_review_count": 5,
+    "rating_average": 3.5384615384615,
+    "sort": "helpful",
+    "pages_fetched": 1,
+    "updated_at": "2026-12-04T05:02:13Z"
+  },
+  "local.squishlab.vr": {
+    "app_id": "64875",
+    "status": "unavailable",
+    "review_count": 0,
+    "store_review_count": null,
+    "rating_average": null,
+    "sort": "helpful",
+    "pages_fetched": 0,
+    "updated_at": "2026-12-04T05:02:16Z"
   }
 }
