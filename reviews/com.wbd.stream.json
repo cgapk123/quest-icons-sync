@@ -1,0 +1,31 @@
+{
+  "app_id": "1300035886526150",
+  "package_name": "com.wbd.stream",
+  "id_source": "known",
+  "status": "ok",
+  "status_message": null,
+  "name": "HBO Max",
+  "rating_average": 3.6666666666667,
+  "rating_count": 3,
+  "review_count": 1,
+  "reviews": [
+    {
+      "id": "1444629185408380",
+      "score": 5,
+      "review_title": "Great app",
+      "review_description": "Now I can watch the new Harry Potter on Quest",
+      "date": 1796944945,
+      "review_helpful_count": 7,
+      "author_display_name": "sznyu",
+      "author_alias": "sznyu",
+      "developer_response": null
+    }
+  ],
+  "total": 1,
+  "sort": "helpful",
+  "ordering": [
+    "TOP"
+  ],
+  "pages_fetched": 1,
+  "fetched_at": "2026-12-11T20:36:15Z"
+}
