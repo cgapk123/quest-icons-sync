@@ -1,0 +1,42 @@
+{
+  "app_id": "6257933531001192",
+  "package_name": "com.TNM.ApeMonkeys",
+  "id_source": "known",
+  "status": "ok",
+  "status_message": null,
+  "name": "Ape Monkeys",
+  "rating_average": 4.2,
+  "rating_count": 5,
+  "review_count": 5,
+  "reviews": [
+    {
+      "id": "227007630495427",
+      "score": 5,
+      "review_title": "A Good Game",
+      "review_description": "This Game is really good but can I have mods pls",
+      "date": 1707270368,
+      "review_helpful_count": 0,
+      "author_display_name": "Loyal_lebK",
+      "author_alias": "Loyal_lebK",
+      "developer_response": null
+    },
+    {
+      "id": "359062730057918",
+      "score": 5,
+      "review_title": "I’m a mod",
+      "review_description": "This game is really cool and fun there is lots of fun stuff to do like horror mountains, forest, zero gravity and shop. It’s a really cool game go download it.",
+      "date": 1705280165,
+      "review_helpful_count": 1,
+      "author_display_name": "d.jr_24",
+      "author_alias": "d.jr_24",
+      "developer_response": null
+    }
+  ],
+  "total": 2,
+  "sort": "helpful",
+  "ordering": [
+    "TOP"
+  ],
+  "pages_fetched": 1,
+  "fetched_at": "2026-12-16T00:07:08Z"
+}
