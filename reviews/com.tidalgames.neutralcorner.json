@@ -1,0 +1,835 @@
+{
+  "app_id": "1497006430165344",
+  "package_name": "com.tidalgames.neutralcorner",
+  "id_source": "known",
+  "status": "ok",
+  "status_message": null,
+  "name": "Neutral Corner",
+  "rating_average": 4.6483516483516,
+  "rating_count": 91,
+  "review_count": 64,
+  "reviews": [
+    {
+      "id": "1486566443675859",
+      "score": 5,
+      "review_title": "Chance To Be The Best VR Boxing Game",
+      "review_description": "Great Physics but wish I could use the joystick in the boxing ring and also be able to have the camera turning be smooth.\n\nI LOVE the knockouts, best KOs for a boxing game on the quest hands down.\n\nI would love to be able to watch full fight replays, maybe give a choice to save the fight replay at the end of the fight, also to be able to turn off the xray body's in replays.\n\nIf the online is anything like the single player I could easily see this becoming the best boxing game on Quest, Boxing games on quest at the moment are going through a rough patch and this game could definitely be the one to change that.",
+      "date": 1797978252,
+      "review_helpful_count": 31,
+      "author_display_name": "fatdogshotgun",
+      "author_alias": "fatdogshotgun",
+      "developer_response": {
+        "body": "Thanks for the review! This is actually really helpful and will definitly added in the future. Like 1.3ish? Try out this new update though, it adds moving in the ring. You can enable it in settings > Body and Space. Cheers, and thanks for the feedback.",
+        "date": 1798137219
+      }
+    },
+    {
+      "id": "1530232713507072",
+      "score": 1,
+      "review_title": "No reviews nothing",
+      "review_description": "So basically, I was stuck on the map and I tried to get my menu to get taller so I wouldn’t be stuck on the map and then after that after I tried to get taller I didn’t like the map didn’t let me do it please if you get stuck out on the map, delete the game and get it back and probably it will let you reset it bye￼.",
+      "date": 1798155409,
+      "review_helpful_count": 9,
+      "author_display_name": "Ay.boogie.wit.the.hoodie",
+      "author_alias": "Ay.boogie.wit.the.hoodie",
+      "developer_response": {
+        "body": "I have fixed this bug in a new update coming out by tomorrow (1.1.6) It was an issue with the floor detection that now uses the players boundary set floor as the default until calibrated. Cheers!",
+        "date": 1798263467
+      }
+    },
+    {
+      "id": "1188020634220935",
+      "score": 5,
+      "review_title": "Hidden gem",
+      "review_description": "This game really is a hidden gem, i saw it on the quest app and thought id try it out.\n\nI tried it.\n\nAmazing game, i thought it was just a regular boxing game until i saw there as a bar fight and a backyard fight, i had to try it out. Played this game for about an hour, loved every second.\n\nOnly thing ill say is that maybe in the bar fight gamemode (if you are playing it solo) you could have an ally that can help you fight alongside you, just a suggestion though. \n\nGot knocked out by a bouncer. 10/10",
+      "date": 1798494347,
+      "review_helpful_count": 4,
+      "author_display_name": "Trezzin111",
+      "author_alias": "Trezzin111",
+      "developer_response": null
+    },
+    {
+      "id": "1571732636013052",
+      "score": 5,
+      "review_title": "🔥🔥🔥",
+      "review_description": "This game surprised me it’s so much fun \nOnly thing is I wish I could move with my joystick in the boxing ring",
+      "date": 1797712515,
+      "review_helpful_count": 18,
+      "author_display_name": "BigNipJip",
+      "author_alias": "BigNipJip",
+      "developer_response": {
+        "body": "Hey dude! Thank you for the review, Ill get started on adding that aswell as another update. Again, thanks for the feedback.",
+        "date": 1797726291
+      }
+    },
+    {
+      "id": "1477511021129842",
+      "score": 5,
+      "review_title": "Yo just got to champion rank",
+      "review_description": "Just wanna say, this is for sure the fun ive had on vr in a while, its physics are great just i wish the game had more (which it will in later updates), but i just lovevthis game and grinding to champion was fun as hell, funny, and challenging, but i was still able to make it to champion in 1 day. I hope this game becomes popular.",
+      "date": 1798275070,
+      "review_helpful_count": 2,
+      "author_display_name": "Killer-Cucumber",
+      "author_alias": "Killer-Cucumber",
+      "developer_response": {
+        "body": "Yeah I agree, My career mode is kinda lack luster. But I am working on a change, a story mode to be alongside the career mode. Cheers!",
+        "date": 1798195001
+      }
+    },
+    {
+      "id": "1527695043760351",
+      "score": 5,
+      "review_title": "Over all it’s great",
+      "review_description": "Really great physics for the game, only 2 things I might consider changing if you can. Joystick movement in the ring (which I’m sure you are already working on), and a regular 1v1 setting in the bar fight. That’s really it, I see lots of potential in this game, please do go from good to bad like boxing underdog, cheering for ya😁",
+      "date": 1798109168,
+      "review_helpful_count": 2,
+      "author_display_name": "cjj.149281",
+      "author_alias": "cjj.149281",
+      "developer_response": {
+        "body": "Thank you Cj! Ive just published a new version for review, In this update ive added:\nNew Procedural Grips, Shirt grabbing, neck grabbing, Ring movement(In free gym press Y), Smooth turning, and vibrations when punching someone. Also I was quite confused when you said please do go from good to bad. Did you mean like DONT go from good to bad like boxing underdog? Cheers.",
+        "date": 1798136488
+      }
+    },
+    {
+      "id": "1198421079373084",
+      "score": 5,
+      "review_title": "My favorite boxing game by a landslide",
+      "review_description": "The game has been so fun, the consistent updates make the game even better and my only quick request would be if the owner could maybe add some more head knockback, so when i hit their chin it would rock their head to the side and they fall.",
+      "date": 1798402762,
+      "review_helpful_count": 2,
+      "author_display_name": "MrjoeVR1",
+      "author_alias": "MrjoeVR1",
+      "developer_response": null
+    },
+    {
+      "id": "1215061454808691",
+      "score": 5,
+      "review_title": "best boxing game ever",
+      "review_description": "I love this game so much but there’s this lil tiny thing I want you to addd could you add like jaw dislocation and perhaps add gore please!!!\nIt would be more fun and please fix the shirt physics because it’s pretty hard to grab them by their shirt because it doesn’t let me grab the back or their shirt or anything",
+      "date": 1798605140,
+      "review_helpful_count": 1,
+      "author_display_name": "lil_kochi",
+      "author_alias": "lil_kochi",
+      "developer_response": null
+    },
+    {
+      "id": "1472007812670418",
+      "score": 5,
+      "review_title": "BEST FREE BOXING GAME ON VR",
+      "review_description": "The physics are great especially In the bar fight mode you can throw bottles smash them on people's heads or throw people into tables and the game is pretty bloody too with broken noses bloody faces knocked out teeth and stuff but this game is so good I've met a lot of friends on it I have now and people in this game are usually pretty nice so I say this is the Best Free or boxing game ON VR",
+      "date": 1798654106,
+      "review_helpful_count": 0,
+      "author_display_name": "Icebreaker1310",
+      "author_alias": "Icebreaker1310",
+      "developer_response": null
+    },
+    {
+      "id": "1520166061184363",
+      "score": 5,
+      "review_title": "it's good",
+      "review_description": "This game is actually good for it being a boxing game, the knockout physics are amazing,the fact that you're able to play co-op if I could give it six dollars or even higher, I would\nI really wish that there was a MMA mode for single player and multiplayer. That's the only idea I have for this game I have way more, but I do not wanna do a essay about this. (typo meant to say six stars)",
+      "date": 1798593826,
+      "review_helpful_count": 1,
+      "author_display_name": "HubertJamesIII",
+      "author_alias": "HubertJamesIII",
+      "developer_response": null
+    },
+    {
+      "id": "28872914475715827",
+      "score": 5,
+      "review_title": "A Breath of Fresh Air",
+      "review_description": "My friend showed me this game and all I can say is that it's a breath of fresh air. Boxing/Fighting games overall have been lackluster and this game made me actually have fun again. I love the bar brawl alot especially with friends. The only issue that I have noticed is that the floor calibrating thing is a bit buggy, I got caught in the floor multiple times and then eventually fixed it. I love the goofy ragdolls, fighting, and overall vibe of the game. This could really be the next best fighting game. Also question, is their a discord for this game at all? If so, I would love to join it.",
+      "date": 1798682083,
+      "review_helpful_count": 0,
+      "author_display_name": "rg.76",
+      "author_alias": "rg.76",
+      "developer_response": null
+    },
+    {
+      "id": "1601645696355123",
+      "score": 5,
+      "review_title": "Only just downloaded",
+      "review_description": "Bestgame ever here's a few tips you should make the the blood better so it drips off the actual face and make more gear anor tournaments and weight classes that would be really good but props to the developers well done guys and another thingake it so they hug sometimes it would be realistic and the ref should like shout stop an make it so if like something happen the frlef would split it up that would be sick. Add mma and UFC to",
+      "date": 1798493213,
+      "review_helpful_count": 1,
+      "author_display_name": "lucasq2014",
+      "author_alias": "lucasq2014",
+      "developer_response": null
+    },
+    {
+      "id": "1628029260385183",
+      "score": 4,
+      "review_title": "Update ideas",
+      "review_description": "I love this game but the only things i don't like about this amazing game is that i hope developers can add server when you join co op you can scroll down on a server list  to see who waiting for a partner and make more custom settings like damage multi multiplier for you and the bot and like bar and make a sandbox mode where you can spawn all of the items in the bar and infinite guys \n And i know I'm asking for a lot but please putentaly add these in the next few updates ❤️",
+      "date": 1798376310,
+      "review_helpful_count": 1,
+      "author_display_name": "saitx1duckyman",
+      "author_alias": "saitx1duckyman",
+      "developer_response": null
+    },
+    {
+      "id": "1707824397490169",
+      "score": 5,
+      "review_title": "peak, just Peak",
+      "review_description": "10/10 game I loved it the bar brawl is my favorite I just want actual head damage to the Npcs when you punch their face hard they actually take damage instead of getting back up every time I hit the face also can you add bleeding out when you stab the Npcs with a broken bottle. Also can you fix this bug when you try to get taller but you float in a weird position.",
+      "date": 1798358059,
+      "review_helpful_count": 1,
+      "author_display_name": "thereal6.333",
+      "author_alias": "thereal6.333",
+      "developer_response": null
+    },
+    {
+      "id": "1548743548325232",
+      "score": 5,
+      "review_title": "Best boxing game",
+      "review_description": "Game is great best game ever blood is not bad but the physics is good and it has like a replay and you can choose your own name and style. Your fighter graphs aren’t great, but the game is so good and it puts how many fights you won how many fights you lost and how many fights you you won by knockout not a bot just so you know download the game. It’s so good. You can pick the levels like if you want to be hard, medium or easy medium low-key is pretty good. if you know how to fight in real life, but if you don’t, I come put easy but if you’re really good, then put hard put not that hard but it’s really good. Really good game. Definitely gonna play it almost every day.\nAgain, not a bot. ￼",
+      "date": 1798069013,
+      "review_helpful_count": 1,
+      "author_display_name": "swackem239",
+      "author_alias": "swackem239",
+      "developer_response": {
+        "body": "Thanks for the feedback! Try out the new update! You can switch on Smooth Turning (If you prefer that) and moving in the rings. Your amazing for this review! Cheers.",
+        "date": 1798137992
+      }
+    },
+    {
+      "id": "1189611076924757",
+      "score": 5,
+      "review_title": "Crazy good game",
+      "review_description": "Dev y'all gotta update the game so it can be even more popular because this game is crazy good and has crazy potential and its  already peak right now.",
+      "date": 1797982083,
+      "review_helpful_count": 4,
+      "author_display_name": "K.MAGMA",
+      "author_alias": "K.MAGMA",
+      "developer_response": {
+        "body": "Thanks for the review! I just updated the game and working on another update for quality and Comfort. Cheers!",
+        "date": 1798136935
+      }
+    },
+    {
+      "id": "1532887619907533",
+      "score": 5,
+      "review_title": "awesome game",
+      "review_description": "I got it just to try it and now I play it all the time, the ragdoll on the knockouts are perfect and the game is itself is sooo good. it should be a crime to make this game free. The game is definitely a good addition.",
+      "date": 1798444652,
+      "review_helpful_count": 1,
+      "author_display_name": "chunky_nuggy",
+      "author_alias": "chunky_nuggy",
+      "developer_response": null
+    },
+    {
+      "id": "1616939998162763",
+      "score": 5,
+      "review_title": "Review",
+      "review_description": "This game is good just needs better ragdoll physics and when you are in multiplayer your teammates body gets all messed up and wonky looking sometimes, over all it’s a fun game with a lot of potential.",
+      "date": 1798676857,
+      "review_helpful_count": 0,
+      "author_display_name": "tuffnut355",
+      "author_alias": "tuffnut355",
+      "developer_response": {
+        "body": "\"Better ragdoll physics\" 😭🙏 aye bruh. This game is focused around the ragdoll physics, Id say its better than most games, what do you not like about it and think I should improve?",
+        "date": 1798710307
+      }
+    },
+    {
+      "id": "1854459261077677",
+      "score": 5,
+      "review_title": "WOULD PAY MY LIVE SAVINGS TO PLAY",
+      "review_description": "This game is PEAK would play again. This could be the next big thing, and it most-definitely should be. This is one of my top 5 new favorite games. Edit: thx for responding! BTW yw",
+      "date": 1798179045,
+      "review_helpful_count": 1,
+      "author_display_name": "Greenday4life",
+      "author_alias": "Greenday4life",
+      "developer_response": null
+    },
+    {
+      "id": "1526603977206597",
+      "score": 4,
+      "review_title": "I got stuck at 12 ft tall and I could it",
+      "review_description": "Great game but they need to fix that bug",
+      "date": 1798206365,
+      "review_helpful_count": 3,
+      "author_display_name": "Chan2fun",
+      "author_alias": "Chan2fun",
+      "developer_response": {
+        "body": "Once I release update 1.1.6 Coming soon in about a day. I fixed this issue and hope to you playing at whatever height you actually are. Cheers!",
+        "date": 1798263370
+      }
+    },
+    {
+      "id": "1583700748154339",
+      "score": 5,
+      "review_title": "Thank you. Thank you",
+      "review_description": "This game is realistic You can punch people Obviously you can go to bar And you can pick up people Thank you so much 😍😍😍😍",
+      "date": 1798673528,
+      "review_helpful_count": 0,
+      "author_display_name": "Cutaway_recap2",
+      "author_alias": "Cutaway_recap2",
+      "developer_response": null
+    },
+    {
+      "id": "1587727061083388",
+      "score": 4,
+      "review_title": "Goat of free games",
+      "review_description": "A best game if you want to fight and get anger out. Didn't try co op but it might be really good",
+      "date": 1798596070,
+      "review_helpful_count": 1,
+      "author_display_name": "jujulian1232",
+      "author_alias": "jujulian1232",
+      "developer_response": null
+    },
+    {
+      "id": "1600068416516790",
+      "score": 5,
+      "review_title": "SUPER FUN",
+      "review_description": "The best free boxing game and the slow motion is ny favorite part of tge game.",
+      "date": 1798628513,
+      "review_helpful_count": 0,
+      "author_display_name": "Pickleboy14",
+      "author_alias": "Pickleboy14",
+      "developer_response": null
+    },
+    {
+      "id": "1548560225004562",
+      "score": 5,
+      "review_title": "Wwwwww",
+      "review_description": "Tuffff ong",
+      "date": 1797971692,
+      "review_helpful_count": 2,
+      "author_display_name": "XKLV",
+      "author_alias": "XKLV",
+      "developer_response": {
+        "body": "Thank you for the review. Cheers!",
+        "date": 1798138173
+      }
+    },
+    {
+      "id": "1478743735330189",
+      "score": 5,
+      "review_title": "Best game",
+      "review_description": "I really don't know why this isn't popular",
+      "date": 1798691861,
+      "review_helpful_count": 0,
+      "author_display_name": "deathskull10",
+      "author_alias": "deathskull10",
+      "developer_response": null
+    },
+    {
+      "id": "1545819464101696",
+      "score": 5,
+      "review_title": "Bloody",
+      "review_description": "I’m very entertained ￼",
+      "date": 1798670215,
+      "review_helpful_count": 0,
+      "author_display_name": "tocabean",
+      "author_alias": "tocabean",
+      "developer_response": null
+    },
+    {
+      "id": "1120764467642118",
+      "score": 3,
+      "review_title": "Missed opportunity",
+      "review_description": "Good game honestly. Even my girl likes it. From the physics and damage, and overall fun I like this game. The downfall is when i realized I cant fight other real players. We only can fight ai. Also the the obvious contortions of the body can be worked on and better graphic and even a early. Access  version of multiplayer can take this game to a 5 to me",
+      "date": 1798632083,
+      "review_helpful_count": 0,
+      "author_display_name": "My.king",
+      "author_alias": "My.king",
+      "developer_response": null
+    },
+    {
+      "id": "1509587674478774",
+      "score": 4,
+      "review_title": "This game is insane😮‍💨",
+      "review_description": "Hey I just installed this game and I’m honestly so mind blown not only is it incredibly fun but it has some realistic physics and punching I love it so much very impressed don’t ever change it.\n\nHot take I think this is already better then some of the big company boxing games and I can’t wait to see this game grow and do well🔥\n\nWhat would make it a 5 star: improved graphics like arenas opponents atmosphere but overall such a great game would recommend",
+      "date": 1798222920,
+      "review_helpful_count": 0,
+      "author_display_name": "salty.corpse",
+      "author_alias": "salty.corpse",
+      "developer_response": {
+        "body": "Merry Christmas! As of right now the \"Low graphics\" are to make up for the physics of the game. I like my game current all though I do agree on the atmosphere part. In 2.0 version of my game (Coming in 5-10 days) Ill get to work on the atmosphere as well as an optional better graphics option for Meta quest 3 only. Thanks for the feedback! Cheers.",
+        "date": 1798263308
+      }
+    },
+    {
+      "id": "1452604034613149",
+      "score": 4,
+      "review_title": "Height",
+      "review_description": "The game is amazing but the height is a problem since I'm short I have to punch upwards and it is a problem for short people so if you can make it so that there is adjustable height it would be perfect the game is great overall there is just a problem with the height",
+      "date": 1798132503,
+      "review_helpful_count": 0,
+      "author_display_name": "PlayWrecker",
+      "author_alias": "PlayWrecker",
+      "developer_response": {
+        "body": "Hi PlayWrecker, Meta has a built in height adjuster in the settings. You go to settings, Accessibility then Mobility and turn on height adjust and you can set your height.",
+        "date": 1798136191
+      }
+    },
+    {
+      "id": "1579448895232267",
+      "score": 5,
+      "review_title": "W game",
+      "review_description": "The game is great all tho I have stick drift the game is good still recommend playing this game it’s like an actual boxing match the graphics are good but sometimes the bots kinda scare me but the game is great if you love boxing I recommend getting this",
+      "date": 1798206260,
+      "review_helpful_count": 0,
+      "author_display_name": "user_5o3",
+      "author_alias": "user_5o3",
+      "developer_response": {
+        "body": "What do you mean by \" the bots kinda scare me\"? I can probably fix them looking souless if that what you mean. Cheers!",
+        "date": 1798263533
+      }
+    },
+    {
+      "id": "1596926843494873",
+      "score": 5,
+      "review_title": "What I expected but to be",
+      "review_description": "Game is crazy fun. I love training in boxing and mma and this makes me break a sweat. Even the dirty boxing is great. Grabbing them by the head and sending hooks or pulling the arm down and getting a free hook. Just fun fun fun till the battery dies",
+      "date": 1798334052,
+      "review_helpful_count": 0,
+      "author_display_name": "tj_stay_fishin",
+      "author_alias": "tj_stay_fishin",
+      "developer_response": {
+        "body": "Thanks! also hearing that your having fun is great because you actually train. I wasn't really aiming for realism but for more fun. Glad you enjoy my game. Cheers.",
+        "date": 1798340031
+      }
+    },
+    {
+      "id": "1480651628474319",
+      "score": 5,
+      "review_title": "Best game for free",
+      "review_description": "This game is so fun I don't know why that guy said I don't like when the joystick I have sick drift But I don't want I don't like to move in the boxing area it's like better like that but when you're like in the you know where the the bar place I like",
+      "date": 1798088704,
+      "review_helpful_count": 0,
+      "author_display_name": "therealJack1215",
+      "author_alias": "therealJack1215",
+      "developer_response": {
+        "body": "Thanks for the review Jack! Ive since added Joystick movement that you can switch on in settings > Body and Space. Cheers!",
+        "date": 1798136545
+      }
+    },
+    {
+      "id": "1496472410223383",
+      "score": 4,
+      "review_title": "Best Vr boxing game for free should be m",
+      "review_description": "Haymaker watch out lol this game is incredible good the boxing is sick and the after view is the best when they get knocked out u need to add where we can walk in the ring tho and the bar needs more stuff to fight like knifes etc",
+      "date": 1798298013,
+      "review_helpful_count": 0,
+      "author_display_name": "Uk_rilo",
+      "author_alias": "Uk_rilo",
+      "developer_response": {
+        "body": "Thanks for the review! You can actually walk. You go to wrist menu > Body and space and at the bottom you can enable it even though its on by default. If your in free gym press Y.",
+        "date": 1798340370
+      }
+    },
+    {
+      "id": "1177759891568720",
+      "score": 5,
+      "review_title": "Best free game I've EVER played",
+      "review_description": "I'm 14 so i play a lot of games, this game i found while scrolling on the app and wanted to try it. Usually with free vr games is slop but this one is awesome the only thing its missing is multiplayer. 9/10",
+      "date": 1798264710,
+      "review_helpful_count": 0,
+      "author_display_name": "Homi4321",
+      "author_alias": "Homi4321",
+      "developer_response": {
+        "body": "Merry Christmas Homi, I do have multiplayer in the game. In the main menu theres Co-op ____ Thats multiplayer. Cheers!",
+        "date": 1798263166
+      }
+    },
+    {
+      "id": "1566218086571913",
+      "score": 5,
+      "review_title": "AMAZING",
+      "review_description": "This game is really good i think you should add knifes and more blood!!!! The game is so good all that i think it needs is more gore and weapons! In the bar! Also joystick movement would be great in the boxing arena",
+      "date": 1798084183,
+      "review_helpful_count": 0,
+      "author_display_name": "Toroloconate",
+      "author_alias": "Toroloconate",
+      "developer_response": {
+        "body": "Thanks! The direction of this game is going to be strictly realistic as possible. A system I have in place decides how much blood should be spawned based on things, so like how fast and hard was the punch. The newest update (V1.1) Has movement that can be enabled in the menu > Body and Space. Cheers!",
+        "date": 1798137705
+      }
+    },
+    {
+      "id": "1449333931606861",
+      "score": 5,
+      "review_title": "Very cool and fun!",
+      "review_description": "Very fun but i wish there can be more blood or gore so then it will look real, And also add a stadium map with chairs and people and in the middle the ring. 10/10 game tho.",
+      "date": 1798698177,
+      "review_helpful_count": 0,
+      "author_display_name": "ssebasml",
+      "author_alias": "ssebasml",
+      "developer_response": null
+    },
+    {
+      "id": "1508954405638155",
+      "score": 3,
+      "review_title": "The game is kind of eh",
+      "review_description": "The game would to better if you nerf the stools for the NPCs because what to you mean if an NPC throws a stools it like 5 shots me but when I do it it does nothing like what?",
+      "date": 1798577927,
+      "review_helpful_count": 0,
+      "author_display_name": "julian.321005",
+      "author_alias": "julian.321005",
+      "developer_response": {
+        "body": "To be fair, in real life I don't think you could handle 2 stools to the head.",
+        "date": 1798710154
+      }
+    },
+    {
+      "id": "1529749700225164",
+      "score": 5,
+      "review_title": "Best free fighting game ever",
+      "review_description": "The game is so good the nose breaking and so on,overall the game is by far the best free fighting game ever and I really hope that developers will keep updating the game and improving it :)",
+      "date": 1798279274,
+      "review_helpful_count": 0,
+      "author_display_name": "dove60",
+      "author_alias": "dove60",
+      "developer_response": {
+        "body": "Thanks! I actively are. The new update will be in 4 - 9 days and will be V2.0 with a bunch of new stuff. Cheers!",
+        "date": 1798340542
+      }
+    },
+    {
+      "id": "1568778452981336",
+      "score": 5,
+      "review_title": "Great game",
+      "review_description": "It's a great game with the multiplayer and career, but when you get knocked down in the career, you can't get back up even with your arms raised and keeping them steady",
+      "date": 1798497572,
+      "review_helpful_count": 0,
+      "author_display_name": "nonbuckle",
+      "author_alias": "nonbuckle",
+      "developer_response": null
+    },
+    {
+      "id": "1601534726370736",
+      "score": 4,
+      "review_title": "I love this game",
+      "review_description": "This game is one of the funnest boxing games EVER PLUS it’s FREE I love it soooo much but, can you please add a UFC mode AND make it so you can do a career in UFC",
+      "date": 1798585525,
+      "review_helpful_count": 0,
+      "author_display_name": "owennovotny13",
+      "author_alias": "owennovotny13",
+      "developer_response": null
+    },
+    {
+      "id": "1520044361194553",
+      "score": 5,
+      "review_title": "Fun and has potential",
+      "review_description": "Tbh, this game even though its on beta its really good and fun and it has really high potential. Please keep developings it it will become crazy good. 💛",
+      "date": 1798033185,
+      "review_helpful_count": 0,
+      "author_display_name": "HashemAlkhatib.11",
+      "author_alias": "HashemAlkhatib.11",
+      "developer_response": {
+        "body": "Thanks! V1.2 Is being worked on currently and will be out in 5 - 10 days. Cheers.",
+        "date": 1798138139
+      }
+    },
+    {
+      "id": "1166152956129394",
+      "score": 5,
+      "review_title": "Goated game",
+      "review_description": "Add brusies and more graphics other than that amazing game 10/10 recomended and please remove the static after you get knocked out it hurts my head",
+      "date": 1798069101,
+      "review_helpful_count": 0,
+      "author_display_name": "LeyoBoyz",
+      "author_alias": "LeyoBoyz",
+      "developer_response": {
+        "body": "Thanks for the review! We intentionally keep the graphics optimized so the game can maintain a smooth 90 FPS on standalone headsets like the Quest 2, even when there's a lot of blood and players/Fighters. I'm actively working on further optimizations to improve the visuals without sacrificing performance! Also Ill work on settings for comfort. Cheers!",
+        "date": 1798136895
+      }
+    },
+    {
+      "id": "1194804146417430",
+      "score": 5,
+      "review_title": "This game is probably better than tftf2",
+      "review_description": "Yo the game is amazing but I wish there was a way to walk in the boxing arena and a way to crouch the game is still very good though",
+      "date": 1798163982,
+      "review_helpful_count": 0,
+      "author_display_name": "joshua25253",
+      "author_alias": "joshua25253",
+      "developer_response": {
+        "body": "Theres a way to walk, Go to settings (Wrist menu) Body and space and the bottom should say walk or something like that. Cheers!",
+        "date": 1798169985
+      }
+    },
+    {
+      "id": "1536482106212131",
+      "score": 2,
+      "review_title": "Make this feature more simpler",
+      "review_description": "I like it but tryna change my height to match the NPC is way to complicated and getting me frustrated",
+      "date": 1798707576,
+      "review_helpful_count": 0,
+      "author_display_name": "Itz_Brooklyn",
+      "author_alias": "Itz_Brooklyn",
+      "developer_response": null
+    },
+    {
+      "id": "1217867210678021",
+      "score": 5,
+      "review_title": "amazing game",
+      "review_description": "beautiful physics for a free game, only thing i recommend is slo mo for the bar fights and a bare knuckle mode or backyard fights",
+      "date": 1798084371,
+      "review_helpful_count": 0,
+      "author_display_name": "oggio333",
+      "author_alias": "oggio333",
+      "developer_response": {
+        "body": "These Will probably come later, but the Slow motion for bar brawl will be in Version 1.2 aswell with other fixes and comfort settings! Cheers.",
+        "date": 1798137024
+      }
+    },
+    {
+      "id": "1132760349766317",
+      "score": 5,
+      "review_title": "Add multiplayer",
+      "review_description": "Such a great game good physics, nice gore, really good, it would even be better if you added multiplayer",
+      "date": 1798304940,
+      "review_helpful_count": 1,
+      "author_display_name": "thisnameismadebymeta.2023",
+      "author_alias": "thisnameismadebymeta.2023",
+      "developer_response": {
+        "body": "There is multiplayer. Its the co-op gamemodes you see.",
+        "date": 1798340161
+      }
+    },
+    {
+      "id": "1608314115688975",
+      "score": 5,
+      "review_title": "NGL JUST GET ON THIS GAME 🔥🔥",
+      "review_description": "This game is worth it they will prolly charge later on so hurry up and get this game",
+      "date": 1798454166,
+      "review_helpful_count": 0,
+      "author_display_name": "whoisthis_wayne",
+      "author_alias": "whoisthis_wayne",
+      "developer_response": null
+    },
+    {
+      "id": "1843649101098157",
+      "score": 5,
+      "review_title": "This honestly has so much potential",
+      "review_description": "It has great physics And has better physics than creed Rise to glory",
+      "date": 1798578936,
+      "review_helpful_count": 0,
+      "author_display_name": "Shaquilleoatmeal47",
+      "author_alias": "Shaquilleoatmeal47",
+      "developer_response": null
+    },
+    {
+      "id": "1511942402002723",
+      "score": 5,
+      "review_title": "It’s great",
+      "review_description": "I love taking anger out on all this dummy’s love the devs hope it becomes even bigger",
+      "date": 1798060750,
+      "review_helpful_count": 1,
+      "author_display_name": "Clapping6.98",
+      "author_alias": "Clapping6.98",
+      "developer_response": {
+        "body": "Thanks! there's no current mode for just dummies so I'll go ahead and add that in 1.2 which will be out in 5 - 10 days. Im a solo dev, but love you too player!",
+        "date": 1798137335
+      }
+    },
+    {
+      "id": "1516165818253628",
+      "score": 5,
+      "review_title": "Peak ngl",
+      "review_description": "It gets me sweaty which means I get good cardio and I get to beat a lot of people",
+      "date": 1798236119,
+      "review_helpful_count": 0,
+      "author_display_name": "pistaburfi",
+      "author_alias": "pistaburfi",
+      "developer_response": null
+    },
+    {
+      "id": "1568935509629932",
+      "score": 5,
+      "review_title": "It’s so fun",
+      "review_description": "It has good stuff and physics and blood and the club and… gave me a good workout I recommend",
+      "date": 1798077647,
+      "review_helpful_count": 1,
+      "author_display_name": "Ducky.21744",
+      "author_alias": "Ducky.21744",
+      "developer_response": {
+        "body": "Thanks! I tried my best! Cheers.",
+        "date": 1798137816
+      }
+    },
+    {
+      "id": "1042347872253904",
+      "score": 5,
+      "review_title": "best with friends",
+      "review_description": "me and my buddy were having so much fun playing co-op boxing and bar fighting",
+      "date": 1798076027,
+      "review_helpful_count": 1,
+      "author_display_name": "BigSmoke1989",
+      "author_alias": "BigSmoke1989",
+      "developer_response": {
+        "body": "Cheers! Thanks for the review, and I like the username.",
+        "date": 1798136630
+      }
+    },
+    {
+      "id": "1167405712561970",
+      "score": 4,
+      "review_title": "Neutral corner",
+      "review_description": "If we could walk it would be a way better game punching is fun tho",
+      "date": 1798140942,
+      "review_helpful_count": 0,
+      "author_display_name": "sivicap1",
+      "author_alias": "sivicap1",
+      "developer_response": {
+        "body": "Aye sir, I implemented walking now, Go to settings (Wrist menu) Body and space and at the bottom the setting should be there. Cheers!",
+        "date": 1798195159
+      }
+    },
+    {
+      "id": "1523398934193218",
+      "score": 5,
+      "review_title": "So scuffed",
+      "review_description": "Genuinely so fun but so scuffed 10/10",
+      "date": 1798650941,
+      "review_helpful_count": 0,
+      "author_display_name": "Ace45100",
+      "author_alias": "Ace45100",
+      "developer_response": {
+        "body": "By 3.0 hopefully all the scuffed allegations will be gone. 5/5 stars on the reviewer.",
+        "date": 1798710346
+      }
+    },
+    {
+      "id": "1622448984278990",
+      "score": 5,
+      "review_title": "Didi",
+      "review_description": "Your so sussy ik you took Fortnite card",
+      "date": 1798678974,
+      "review_helpful_count": 0,
+      "author_display_name": "ilovefemboyss1",
+      "author_alias": "ilovefemboyss1",
+      "developer_response": {
+        "body": "😉😏",
+        "date": 1798710243
+      }
+    },
+    {
+      "id": "1190814230108833",
+      "score": 5,
+      "review_title": "Need more games by you",
+      "review_description": "Please make more peak games",
+      "date": 1798601893,
+      "review_helpful_count": 0,
+      "author_display_name": "monkeyluis0",
+      "author_alias": "monkeyluis0",
+      "developer_response": null
+    },
+    {
+      "id": "1198377339508486",
+      "score": 5,
+      "review_title": "Crazy",
+      "review_description": "The falling when punching is funny and is just to good",
+      "date": 1798123851,
+      "review_helpful_count": 0,
+      "author_display_name": "GH0S13D",
+      "author_alias": "GH0S13D",
+      "developer_response": {
+        "body": "Thank you! That why I spent a lot of time and effort on this game, its because the boxing games that are currently out dont have proper ragdoll physics so, I decided to make my own.",
+        "date": 1798136291
+      }
+    },
+    {
+      "id": "1456777037527994",
+      "score": 5,
+      "review_title": "Very good game",
+      "review_description": "I really like this game and the multi-player",
+      "date": 1798377132,
+      "review_helpful_count": 0,
+      "author_display_name": "Domantas5065",
+      "author_alias": "Domantas5065",
+      "developer_response": null
+    },
+    {
+      "id": "1604306066095197",
+      "score": 5,
+      "review_title": "🔥🔥🔥🔥🔥",
+      "review_description": "🔥🔥🔥🔥🔥🔥",
+      "date": 1798617397,
+      "review_helpful_count": 0,
+      "author_display_name": "FriendlyToucan198",
+      "author_alias": "FriendlyToucan198",
+      "developer_response": null
+    },
+    {
+      "id": "1549309144938896",
+      "score": 5,
+      "review_title": "Tuff",
+      "review_description": "More maps and gore guns pvp",
+      "date": 1798172340,
+      "review_helpful_count": 0,
+      "author_display_name": "WOKPLL",
+      "author_alias": "WOKPLL",
+      "developer_response": {
+        "body": "Boxing game, not a shooting game. In later update I'll be working on new rings, and better graphics, in the next update VERY soon will come a backyard Bare knuckle fights. Cheers!",
+        "date": 1798195109
+      }
+    },
+    {
+      "id": "1622933614225747",
+      "score": 5,
+      "review_title": "The best vr games",
+      "review_description": "Is the best free games on quest",
+      "date": 1798087239,
+      "review_helpful_count": 1,
+      "author_display_name": "ROBOTDAGOAT",
+      "author_alias": "ROBOTDAGOAT",
+      "developer_response": {
+        "body": "Thanks! I look forward to a lot of players downloading and enjoying my game! Cheers.",
+        "date": 1798137553
+      }
+    },
+    {
+      "id": "1419690261237623",
+      "score": 5,
+      "review_title": "Yep",
+      "review_description": "Yep",
+      "date": 1798332540,
+      "review_helpful_count": 0,
+      "author_display_name": "RadiantParrotFish2351",
+      "author_alias": "RadiantParrotFish2351",
+      "developer_response": {
+        "body": "Yep.",
+        "date": 1798340040
+      }
+    },
+    {
+      "id": "1555056547694800",
+      "score": 5,
+      "review_title": "Maybe it can be better",
+      "review_description": "Add walking in game",
+      "date": 1798061415,
+      "review_helpful_count": 1,
+      "author_display_name": "mangoeater7",
+      "author_alias": "mangoeater7",
+      "developer_response": {
+        "body": "Hey MangoEater (Love the name) In the newest update if you open the wrist menu and go to Body and Space you can turn on movement in the ring and in free gym press Y. Cheers.",
+        "date": 1798138072
+      }
+    },
+    {
+      "id": "1555484947648229",
+      "score": 5,
+      "review_title": "Nyyyyuy",
+      "review_description": "J",
+      "date": 1798230539,
+      "review_helpful_count": 0,
+      "author_display_name": "BIGBOY.1",
+      "author_alias": "BIGBOY.1",
+      "developer_response": {
+        "body": "Nyyyyuy",
+        "date": 1798340624
+      }
+    }
+  ],
+  "total": 64,
+  "sort": "helpful",
+  "ordering": [
+    "TOP"
+  ],
+  "pages_fetched": 4,
+  "fetched_at": "2026-12-31T12:36:48Z"
+}
