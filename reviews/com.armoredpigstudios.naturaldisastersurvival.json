@@ -1,0 +1,835 @@
+{
+  "app_id": "1367328969796929",
+  "package_name": "com.armoredpigstudios.naturaldisastersurvival",
+  "id_source": "known",
+  "status": "ok",
+  "status_message": null,
+  "name": "DISASTER SURVIVAL",
+  "rating_average": 4.5634920634921,
+  "rating_count": 126,
+  "review_count": 64,
+  "reviews": [
+    {
+      "id": "1515346964997733",
+      "score": 2,
+      "review_title": "Fun game but...",
+      "review_description": "I really enjoy this game, even more because there's an option to use normal movement and not the god awful gorilla tag movement, but the switch room option just doesn't work, I press it and it just puts me in the same room over and over again, pls fix this",
+      "date": 1798139924,
+      "review_helpful_count": 3,
+      "author_display_name": "MozzaYT",
+      "author_alias": "MozzaYT",
+      "developer_response": null
+    },
+    {
+      "id": "28851256514575094",
+      "score": 1,
+      "review_title": "Completely Unplayable on Quest 3",
+      "review_description": "Half of the right side of the screen is completely black which was terrible to look at and nauseating. On top of that the game is clearly ai and just terrible.",
+      "date": 1795904338,
+      "review_helpful_count": 6,
+      "author_display_name": "millerxfi",
+      "author_alias": "millerxfi",
+      "developer_response": {
+        "body": "Please post what you saw in our Discord at dsc.gg/disastersurvival so we can see the bug specifically. If we can confirm it, we can fix it. Thanks",
+        "date": 1796149736
+      }
+    },
+    {
+      "id": "1167232566287528",
+      "score": 5,
+      "review_title": "Health Minimum",
+      "review_description": "I feel the health is too small for this game If I get hit once then I feel like I'm already dead. I feel like that's the only problem with this game The rest of the game is really good though so that's really it",
+      "date": 1796961130,
+      "review_helpful_count": 2,
+      "author_display_name": "mt47vr",
+      "author_alias": "mt47vr",
+      "developer_response": {
+        "body": "Glad you're loving the rest of the game. Health that runs out after one hit is useful feedback, and we've noted it.",
+        "date": 1796742589
+      }
+    },
+    {
+      "id": "1513074568562015",
+      "score": 5,
+      "review_title": "Love it",
+      "review_description": "I love this game I was browsing stuff and I came across this and it’s so fun great community way better than gilla I like it better than gilla keep the good work going",
+      "date": 1798674671,
+      "review_helpful_count": 0,
+      "author_display_name": "YellowMellon_vr",
+      "author_alias": "YellowMellon_vr",
+      "developer_response": null
+    },
+    {
+      "id": "1021759024320924",
+      "score": 5,
+      "review_title": "This has potential",
+      "review_description": "This game is fun. I like the different disasters. But they need to add more disasters and revamp the lobby",
+      "date": 1795972047,
+      "review_helpful_count": 3,
+      "author_display_name": "ShakeZula1",
+      "author_alias": "ShakeZula1",
+      "developer_response": {
+        "body": "Glad the different disasters are a hit. More are already on the way. Tell us what you'd change about the lobby in our Discord at dsc.gg/disastersurvival.",
+        "date": 1796157138
+      }
+    },
+    {
+      "id": "1414868465053782",
+      "score": 5,
+      "review_title": "GAME IS SO GOOD",
+      "review_description": "Its funny seeing People get fling off the map but please make earthquake more ez to survival",
+      "date": 1797826066,
+      "review_helpful_count": 1,
+      "author_display_name": "GlowingPygmyGoat8102",
+      "author_alias": "GlowingPygmyGoat8102",
+      "developer_response": {
+        "body": "Watching people get flung off the map never gets old. What makes the earthquake so hard to survive for you? Tell us in our Discord at dsc.gg/disastersurvival so we can take a look at it.",
+        "date": 1798038226
+      }
+    },
+    {
+      "id": "1514656201728616",
+      "score": 5,
+      "review_title": "Hhfdbvwd,",
+      "review_description": "Ghgffcsdn",
+      "date": 1797987075,
+      "review_helpful_count": 2,
+      "author_display_name": "freindlyhurricane000",
+      "author_alias": "freindlyhurricane000",
+      "developer_response": null
+    },
+    {
+      "id": "1174588271609518",
+      "score": 5,
+      "review_title": "Good game",
+      "review_description": "There is a hacker with no name and like over a million wins he makes it so rounds end super early and yeah",
+      "date": 1797107252,
+      "review_helpful_count": 1,
+      "author_display_name": "mr.fart2443",
+      "author_alias": "mr.fart2443",
+      "developer_response": null
+    },
+    {
+      "id": "1479075101961765",
+      "score": 5,
+      "review_title": "THE TORNADO TOOK JIMMY!!",
+      "review_description": "Poor jimmy 😢",
+      "date": 1796722800,
+      "review_helpful_count": 3,
+      "author_display_name": "Rustyboi13",
+      "author_alias": "Rustyboi13",
+      "developer_response": {
+        "body": "Rest easy, Jimmy. The tornado shows no mercy :)",
+        "date": 1796742659
+      }
+    },
+    {
+      "id": "1430700156803520",
+      "score": 5,
+      "review_title": "Yay",
+      "review_description": "Good",
+      "date": 1798666230,
+      "review_helpful_count": 0,
+      "author_display_name": "pillow.1234",
+      "author_alias": "pillow.1234",
+      "developer_response": null
+    },
+    {
+      "id": "1572854702582300",
+      "score": 5,
+      "review_title": "Good",
+      "review_description": "Good",
+      "date": 1798665145,
+      "review_helpful_count": 0,
+      "author_display_name": "CitizenGman",
+      "author_alias": "CitizenGman",
+      "developer_response": null
+    },
+    {
+      "id": "1536192852900329",
+      "score": 5,
+      "review_title": "Play this game",
+      "review_description": "Such a great game with a lot of thought",
+      "date": 1796501725,
+      "review_helpful_count": 2,
+      "author_display_name": "rocknrollxpress.2024",
+      "author_alias": "rocknrollxpress.2024",
+      "developer_response": {
+        "body": "A lot of thought went into the disasters, so that really means a lot to us.",
+        "date": 1796742434
+      }
+    },
+    {
+      "id": "1495084730352112",
+      "score": 1,
+      "review_title": "BAN BOBBY FISHERMAN",
+      "review_description": "There's this dude and he is abusing the paid items",
+      "date": 1796078721,
+      "review_helpful_count": 2,
+      "author_display_name": "sharkcroc67",
+      "author_alias": "sharkcroc67",
+      "developer_response": {
+        "body": "Sorry another player spoiled your rounds. Please report them through the Quest menu, and post a clip in our Discord at dsc.gg/disastersurvival so we can look into it.",
+        "date": 1796149777
+      }
+    },
+    {
+      "id": "1510861992109052",
+      "score": 1,
+      "review_title": "Trash",
+      "review_description": "This game is So stupid. I die out of nowhere for no reason? Like what the hell",
+      "date": 1796597575,
+      "review_helpful_count": 1,
+      "author_display_name": "porterpigiscool",
+      "author_alias": "porterpigiscool",
+      "developer_response": null
+    },
+    {
+      "id": "1518046061394483",
+      "score": 5,
+      "review_title": "U",
+      "review_description": "Good",
+      "date": 1797730930,
+      "review_helpful_count": 0,
+      "author_display_name": "UnEstrad",
+      "author_alias": "UnEstrad",
+      "developer_response": {
+        "body": "Good to hear, UnEstrad. Keep your head up for the next disaster.",
+        "date": 1797779074
+      }
+    },
+    {
+      "id": "1570792792779042",
+      "score": 5,
+      "review_title": "Good game",
+      "review_description": "Very good game",
+      "date": 1797641468,
+      "review_helpful_count": 0,
+      "author_display_name": "VR_12231",
+      "author_alias": "VR_12231",
+      "developer_response": {
+        "body": "Very good is what we like to hear. See you in the next disaster.",
+        "date": 1797651194
+      }
+    },
+    {
+      "id": "1505075359361395",
+      "score": 5,
+      "review_title": "Good game love it",
+      "review_description": "Best gameEVER",
+      "date": 1797390271,
+      "review_helpful_count": 0,
+      "author_display_name": "eggvr1234512",
+      "author_alias": "eggvr1234512",
+      "developer_response": {
+        "body": "Best game ever is a lot to live up to. We'll keep the disasters coming.",
+        "date": 1797651169
+      }
+    },
+    {
+      "id": "1513299031861848",
+      "score": 1,
+      "review_title": "Remove pushing",
+      "review_description": "There was this player called MONKEY and he was using push omg it was anoying",
+      "date": 1796320611,
+      "review_helpful_count": 1,
+      "author_display_name": "timmybobshorts",
+      "author_alias": "timmybobshorts",
+      "developer_response": null
+    },
+    {
+      "id": "1551268331401636",
+      "score": 4,
+      "review_title": "Good game",
+      "review_description": "Love the game but you need to fix the debris/hit box",
+      "date": 1796491490,
+      "review_helpful_count": 1,
+      "author_display_name": "SillySeaOtter364",
+      "author_alias": "SillySeaOtter364",
+      "developer_response": null
+    },
+    {
+      "id": "1816336559423221",
+      "score": 1,
+      "review_title": "Part of my screen is missing",
+      "review_description": "Why bro i cant see",
+      "date": 1797212514,
+      "review_helpful_count": 0,
+      "author_display_name": "stomlin11",
+      "author_alias": "stomlin11",
+      "developer_response": null
+    },
+    {
+      "id": "1461595243709544",
+      "score": 5,
+      "review_title": "Cool",
+      "review_description": "Hi",
+      "date": 1795905827,
+      "review_helpful_count": 2,
+      "author_display_name": "chin_sonic",
+      "author_alias": "chin_sonic",
+      "developer_response": {
+        "body": "Hi, chin_sonic. Glad you think it's cool.",
+        "date": 1796157100
+      }
+    },
+    {
+      "id": "1925665311942815",
+      "score": 3,
+      "review_title": "Pls fix this",
+      "review_description": "The game is good but the hit box is bad",
+      "date": 1796680920,
+      "review_helpful_count": 0,
+      "author_display_name": "matuahivaa",
+      "author_alias": "matuahivaa",
+      "developer_response": null
+    },
+    {
+      "id": "1466330253237379",
+      "score": 5,
+      "review_title": "Poop",
+      "review_description": "So tiky i should poop",
+      "date": 1796686541,
+      "review_helpful_count": 0,
+      "author_display_name": "callum847",
+      "author_alias": "callum847",
+      "developer_response": {
+        "body": "Thanks for the five stars, callum847. See you in the next disaster.",
+        "date": 1796742635
+      }
+    },
+    {
+      "id": "1538602689330314",
+      "score": 5,
+      "review_title": "Fun",
+      "review_description": "Fun",
+      "date": 1797055422,
+      "review_helpful_count": 0,
+      "author_display_name": "taggervr12",
+      "author_alias": "taggervr12",
+      "developer_response": {
+        "body": "Glad you're having fun, taggervr12. The next disaster is already on its way.",
+        "date": 1797260905
+      }
+    },
+    {
+      "id": "1484945538032455",
+      "score": 4,
+      "review_title": "Good game",
+      "review_description": "I just want the paper bag",
+      "date": 1796512449,
+      "review_helpful_count": 1,
+      "author_display_name": "dogstill",
+      "author_alias": "dogstill",
+      "developer_response": null
+    },
+    {
+      "id": "1536074066249131",
+      "score": 5,
+      "review_title": "Rl,y",
+      "review_description": "Good good",
+      "date": 1796839742,
+      "review_helpful_count": 0,
+      "author_display_name": "Spiiiirat",
+      "author_alias": "Spiiiirat",
+      "developer_response": {
+        "body": "Double good works for us. See you in the next disaster :)",
+        "date": 1797001601
+      }
+    },
+    {
+      "id": "1167795792510710",
+      "score": 5,
+      "review_title": "So fun",
+      "review_description": "So fun",
+      "date": 1796604187,
+      "review_helpful_count": 1,
+      "author_display_name": "hazman_H4RZ4RD",
+      "author_alias": "hazman_H4RZ4RD",
+      "developer_response": {
+        "body": "So fun twice over. See you in the next round.",
+        "date": 1796742567
+      }
+    },
+    {
+      "id": "1558983887290809",
+      "score": 5,
+      "review_title": "Fun with freinds",
+      "review_description": "Yeahhh",
+      "date": 1796686395,
+      "review_helpful_count": 0,
+      "author_display_name": "johnisgooder",
+      "author_alias": "johnisgooder",
+      "developer_response": {
+        "body": "Surviving a disaster is always better with friends. Glad you're having fun.",
+        "date": 1796742610
+      }
+    },
+    {
+      "id": "1441964235667476",
+      "score": 5,
+      "review_title": "Fun",
+      "review_description": "Love to play with friends \n❤️",
+      "date": 1795969722,
+      "review_helpful_count": 1,
+      "author_display_name": "soulraity000",
+      "author_alias": "soulraity000",
+      "developer_response": {
+        "body": "Playing with friends is the best way to face a disaster. Thanks for bringing them along.",
+        "date": 1796157230
+      }
+    },
+    {
+      "id": "1539895379199977",
+      "score": 1,
+      "review_title": "Poop",
+      "review_description": "This game is Bad",
+      "date": 1796089931,
+      "review_helpful_count": 1,
+      "author_display_name": "PricklyCanary2736",
+      "author_alias": "PricklyCanary2736",
+      "developer_response": {
+        "body": "Sorry it wasn't for you. We're in Early Access and still building, so tell us what you'd change in our Discord at dsc.gg/disastersurvival.",
+        "date": 1796149788
+      }
+    },
+    {
+      "id": "1467611808831042",
+      "score": 1,
+      "review_title": "Ai slop.",
+      "review_description": "Claude's plan.",
+      "date": 1796329036,
+      "review_helpful_count": 2,
+      "author_display_name": "gm_Green",
+      "author_alias": "gm_Green",
+      "developer_response": null
+    },
+    {
+      "id": "1484827961381559",
+      "score": 4,
+      "review_title": "Fun",
+      "review_description": "Fix invites",
+      "date": 1796092120,
+      "review_helpful_count": 1,
+      "author_display_name": "The_Ceaseless_Watcher",
+      "author_alias": "The_Ceaseless_Watcher",
+      "developer_response": {
+        "body": "Happy to hear it's fun. Tell us what goes wrong with invites in our Discord at dsc.gg/disastersurvival so we can prioritize it.",
+        "date": 1796157169
+      }
+    },
+    {
+      "id": "1175807478751098",
+      "score": 1,
+      "review_title": "Its needs something kinda now",
+      "review_description": "Drifting and when I went to the settings, I saw that the only options were smooth and snap which I have and I need the turning off. I do not want I can turn in real life. So please add the turning system off, please",
+      "date": 1796958132,
+      "review_helpful_count": 0,
+      "author_display_name": "moshmom.2023",
+      "author_alias": "moshmom.2023",
+      "developer_response": null
+    },
+    {
+      "id": "1620605237791937",
+      "score": 5,
+      "review_title": "BEST GAME",
+      "review_description": "Best game ever get it like its so fun and there is so much people playing",
+      "date": 1798684527,
+      "review_helpful_count": 0,
+      "author_display_name": "K1TK4TZ",
+      "author_alias": "K1TK4TZ",
+      "developer_response": null
+    },
+    {
+      "id": "1508206765710505",
+      "score": 4,
+      "review_title": "Pretty solid",
+      "review_description": "Pretty cool game, BUT, its a bit laggy, also slurs sooo😞",
+      "date": 1798603431,
+      "review_helpful_count": 0,
+      "author_display_name": "The_0CTY",
+      "author_alias": "The_0CTY",
+      "developer_response": null
+    },
+    {
+      "id": "1518759714664955",
+      "score": 4,
+      "review_title": "Review",
+      "review_description": "I realy like this game as it shows real life disasters",
+      "date": 1798122243,
+      "review_helpful_count": 0,
+      "author_display_name": "stealthy.2026",
+      "author_alias": "stealthy.2026",
+      "developer_response": {
+        "body": "Real disasters are a lot more fun when you can respawn. There are 25 in the game so far, with more coming. Which one gets you the most?",
+        "date": 1798297504
+      }
+    },
+    {
+      "id": "1202738915535835",
+      "score": 5,
+      "review_title": "Peak",
+      "review_description": "Gfh",
+      "date": 1798685419,
+      "review_helpful_count": 0,
+      "author_display_name": "Jax1234566998",
+      "author_alias": "Jax1234566998",
+      "developer_response": null
+    },
+    {
+      "id": "1607993569053252",
+      "score": 5,
+      "review_title": "W",
+      "review_description": "Good game",
+      "date": 1798646991,
+      "review_helpful_count": 0,
+      "author_display_name": "badvrplayer67",
+      "author_alias": "badvrplayer67",
+      "developer_response": null
+    },
+    {
+      "id": "1513598845177848",
+      "score": 5,
+      "review_title": "W",
+      "review_description": "Nice",
+      "date": 1798330161,
+      "review_helpful_count": 0,
+      "author_display_name": "Nano_Byte",
+      "author_alias": "Nano_Byte",
+      "developer_response": null
+    },
+    {
+      "id": "1208892575002624",
+      "score": 5,
+      "review_title": "Ya",
+      "review_description": "Fun",
+      "date": 1797969967,
+      "review_helpful_count": 0,
+      "author_display_name": "ChillieVR1",
+      "author_alias": "ChillieVR1",
+      "developer_response": {
+        "body": "Ya, fun is the goal. Good luck out there, ChillieVR1.",
+        "date": 1798038237
+      }
+    },
+    {
+      "id": "1503596386171781",
+      "score": 4,
+      "review_title": "Good",
+      "review_description": "Make it able to swim in gorilla tag movement as well",
+      "date": 1797161010,
+      "review_helpful_count": 0,
+      "author_display_name": "Bobethythe3rd",
+      "author_alias": "Bobethythe3rd",
+      "developer_response": {
+        "body": "Swimming with Gorilla Tag movement is a great idea, and we've noted it. Glad you're having a good time, Bobethythe3rd.",
+        "date": 1797260960
+      }
+    },
+    {
+      "id": "1534210906448124",
+      "score": 5,
+      "review_title": "Best game ever",
+      "review_description": "Best",
+      "date": 1797973928,
+      "review_helpful_count": 0,
+      "author_display_name": "mikegillavr",
+      "author_alias": "mikegillavr",
+      "developer_response": {
+        "body": "Best twice in one review is hard to top. Thank you, cheezyboy45!",
+        "date": 1798038248
+      }
+    },
+    {
+      "id": "1191402207173888",
+      "score": 5,
+      "review_title": "Pretty good game",
+      "review_description": "Its fun but the bacl screen thing is annoying",
+      "date": 1797047261,
+      "review_helpful_count": 0,
+      "author_display_name": "ShelloVr17",
+      "author_alias": "ShelloVr17",
+      "developer_response": null
+    },
+    {
+      "id": "1203119342401006",
+      "score": 5,
+      "review_title": "Nice",
+      "review_description": "🤐🤐🤐🤐🤐🤐🤐🤐🤐",
+      "date": 1797187075,
+      "review_helpful_count": 0,
+      "author_display_name": "d_i_z_zy",
+      "author_alias": "d_i_z_zy",
+      "developer_response": {
+        "body": "Your secret's safe with us. Thanks for the five stars, Dizzy_6x.",
+        "date": 1797260982
+      }
+    },
+    {
+      "id": "1549428014913515",
+      "score": 3,
+      "review_title": "Fix it",
+      "review_description": "If i though loose debree i die",
+      "date": 1797276429,
+      "review_helpful_count": 0,
+      "author_display_name": "mymandaman",
+      "author_alias": "mymandaman",
+      "developer_response": null
+    },
+    {
+      "id": "1556620534192701",
+      "score": 5,
+      "review_title": "Hhhb",
+      "review_description": "Yb",
+      "date": 1797949605,
+      "review_helpful_count": 0,
+      "author_display_name": "Flyingcapuchin12709",
+      "author_alias": "Flyingcapuchin12709",
+      "developer_response": null
+    },
+    {
+      "id": "1558944020626616",
+      "score": 5,
+      "review_title": "Good",
+      "review_description": "So fun",
+      "date": 1797787207,
+      "review_helpful_count": 0,
+      "author_display_name": "ExactOpposum811",
+      "author_alias": "ExactOpposum811",
+      "developer_response": {
+        "body": "So fun is what we're after. Watch out for the next one, ExactOpposum811.",
+        "date": 1798038215
+      }
+    },
+    {
+      "id": "1573212355869668",
+      "score": 5,
+      "review_title": "Top tier game",
+      "review_description": "I loove it",
+      "date": 1797536463,
+      "review_helpful_count": 0,
+      "author_display_name": "doggvrfr",
+      "author_alias": "doggvrfr",
+      "developer_response": {
+        "body": "Top tier is a title we'll happily wear. Glad you love it, doggvrfr.",
+        "date": 1797651181
+      }
+    },
+    {
+      "id": "1411955265345613",
+      "score": 5,
+      "review_title": "Its pretty good",
+      "review_description": "You survive and its really",
+      "date": 1797123567,
+      "review_helpful_count": 0,
+      "author_display_name": "c00lp0tat0",
+      "author_alias": "c00lp0tat0",
+      "developer_response": {
+        "body": "Surviving is the whole job, and it sounds like you're on it. Good luck with the next disaster, c00lp0tat0.",
+        "date": 1797260938
+      }
+    },
+    {
+      "id": "1430353796837712",
+      "score": 5,
+      "review_title": "I love it",
+      "review_description": "Ever thing is good",
+      "date": 1797127341,
+      "review_helpful_count": 0,
+      "author_display_name": "bubblybell",
+      "author_alias": "bubblybell",
+      "developer_response": {
+        "body": "Everything being good is exactly what we want to hear. Thanks for playing, bubblybell.",
+        "date": 1797260949
+      }
+    },
+    {
+      "id": "1413663181841191",
+      "score": 5,
+      "review_title": "Sow good",
+      "review_description": "Ft",
+      "date": 1797097557,
+      "review_helpful_count": 0,
+      "author_display_name": "Mitch.007",
+      "author_alias": "Mitch.007",
+      "developer_response": {
+        "body": "So good is what we're going for. Catch you in the next disaster.",
+        "date": 1797260927
+      }
+    },
+    {
+      "id": "1481974834999021",
+      "score": 5,
+      "review_title": "Peak",
+      "review_description": "Peak",
+      "date": 1797182862,
+      "review_helpful_count": 0,
+      "author_display_name": "leojames_vr",
+      "author_alias": "leojames_vr",
+      "developer_response": {
+        "body": "Peak is as high as it gets. See you on the high ground next round.",
+        "date": 1797260971
+      }
+    },
+    {
+      "id": "1530344748938234",
+      "score": 5,
+      "review_title": "Hhm",
+      "review_description": "Jjk",
+      "date": 1797209712,
+      "review_helpful_count": 0,
+      "author_display_name": "wiegand5b",
+      "author_alias": "wiegand5b",
+      "developer_response": null
+    },
+    {
+      "id": "1587819561070788",
+      "score": 5,
+      "review_title": "Hhggk",
+      "review_description": "Hhh",
+      "date": 1797188036,
+      "review_helpful_count": 0,
+      "author_display_name": "unkown666666",
+      "author_alias": "unkown666666",
+      "developer_response": null
+    },
+    {
+      "id": "1184323914110473",
+      "score": 5,
+      "review_title": "M",
+      "review_description": "Soooooo fun",
+      "date": 1796868896,
+      "review_helpful_count": 0,
+      "author_display_name": "KoKoCoMo",
+      "author_alias": "KoKoCoMo",
+      "developer_response": {
+        "body": "We'll take every one of those o's. Thanks for playing DISASTER SURVIVAL.",
+        "date": 1797001612
+      }
+    },
+    {
+      "id": "1475378972330868",
+      "score": 5,
+      "review_title": "Hi",
+      "review_description": "Hi",
+      "date": 1797059807,
+      "review_helpful_count": 0,
+      "author_display_name": "BastianX",
+      "author_alias": "BastianX",
+      "developer_response": {
+        "body": "Hi, BastianX. Keep an eye on the sky out there.",
+        "date": 1797260916
+      }
+    },
+    {
+      "id": "1477910405410059",
+      "score": 4,
+      "review_title": "T",
+      "review_description": "Uff",
+      "date": 1797086183,
+      "review_helpful_count": 0,
+      "author_display_name": "iplayvrfrfr.2026",
+      "author_alias": "iplayvrfrfr.2026",
+      "developer_response": null
+    },
+    {
+      "id": "1517439214783150",
+      "score": 5,
+      "review_title": "Nice",
+      "review_description": "Love",
+      "date": 1797026335,
+      "review_helpful_count": 0,
+      "author_display_name": "HotlineGT",
+      "author_alias": "HotlineGT",
+      "developer_response": {
+        "body": "Love right back at you. Stay safe out there, or at least try to.",
+        "date": 1797260893
+      }
+    },
+    {
+      "id": "1130022016693779",
+      "score": 5,
+      "review_title": "Good game",
+      "review_description": "Vvery fun",
+      "date": 1796534654,
+      "review_helpful_count": 0,
+      "author_display_name": "taborontop",
+      "author_alias": "taborontop",
+      "developer_response": {
+        "body": "Very fun is what we love to hear. Thanks for playing DISASTER SURVIVAL.",
+        "date": 1797002502
+      }
+    },
+    {
+      "id": "1388994030973872",
+      "score": 3,
+      "review_title": "Hj",
+      "review_description": "Rh",
+      "date": 1796516256,
+      "review_helpful_count": 0,
+      "author_display_name": "ANCG24",
+      "author_alias": "ANCG24",
+      "developer_response": null
+    },
+    {
+      "id": "1512263755303845",
+      "score": 5,
+      "review_title": "Fun",
+      "review_description": "I like it",
+      "date": 1796245672,
+      "review_helpful_count": 0,
+      "author_display_name": "xASTROxGAMINGx",
+      "author_alias": "xASTROxGAMINGx",
+      "developer_response": {
+        "body": "Glad you like it. There are plenty more disasters waiting for you, so jump back in with friends.",
+        "date": 1796483081
+      }
+    },
+    {
+      "id": "1443036982225856",
+      "score": 5,
+      "review_title": "V",
+      "review_description": "Vggcnjtr",
+      "date": 1795996337,
+      "review_helpful_count": 0,
+      "author_display_name": "Banahead",
+      "author_alias": "Banahead",
+      "developer_response": null
+    },
+    {
+      "id": "1504347486089625",
+      "score": 5,
+      "review_title": "Wow",
+      "review_description": "Cool\n Stuff",
+      "date": 1795974986,
+      "review_helpful_count": 0,
+      "author_display_name": "shooter.545.2025",
+      "author_alias": "shooter.545.2025",
+      "developer_response": {
+        "body": "Wow is the reaction we want when a disaster hits. Thanks for playing.",
+        "date": 1796157148
+      }
+    },
+    {
+      "id": "1465253930007152",
+      "score": 5,
+      "review_title": "W",
+      "review_description": "W",
+      "date": 1796002329,
+      "review_helpful_count": 0,
+      "author_display_name": "Ballen07",
+      "author_alias": "Ballen07",
+      "developer_response": {
+        "body": "Big W for us. Thanks for playing DISASTER SURVIVAL.",
+        "date": 1796157159
+      }
+    }
+  ],
+  "total": 64,
+  "sort": "helpful",
+  "ordering": [
+    "TOP"
+  ],
+  "pages_fetched": 4,
+  "fetched_at": "2026-12-31T12:10:44Z"
+}

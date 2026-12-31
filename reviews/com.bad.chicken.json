@@ -1,0 +1,42 @@
+{
+  "app_id": "1358652137342559",
+  "package_name": "com.bad.chicken",
+  "id_source": "known",
+  "status": "ok",
+  "status_message": null,
+  "name": "Bad Chicken",
+  "rating_average": 4.2,
+  "rating_count": 5,
+  "review_count": 2,
+  "reviews": [
+    {
+      "id": "1540371202491814",
+      "score": 3,
+      "review_title": "Meh",
+      "review_description": "The game is fun but when i got the restaurant at 1,1 the farmer somehow killed me and when he kills me the 2 time i need to restart my game to play again game is not that bad tho",
+      "date": 1798312591,
+      "review_helpful_count": 0,
+      "author_display_name": "KOALAVRGILLA",
+      "author_alias": "KOALAVRGILLA",
+      "developer_response": null
+    },
+    {
+      "id": "1458449660695199",
+      "score": 4,
+      "review_title": "Multiplayer ples",
+      "review_description": "Its fun little glitchy please ad multiplayer tho",
+      "date": 1798426979,
+      "review_helpful_count": 1,
+      "author_display_name": "cheetah11",
+      "author_alias": "cheetah11",
+      "developer_response": null
+    }
+  ],
+  "total": 2,
+  "sort": "helpful",
+  "ordering": [
+    "TOP"
+  ],
+  "pages_fetched": 1,
+  "fetched_at": "2026-12-31T12:11:11Z"
+}

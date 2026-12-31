@@ -1,0 +1,42 @@
+{
+  "app_id": "1492768583044872",
+  "package_name": "com.antares.mars",
+  "id_source": "known",
+  "status": "ok",
+  "status_message": null,
+  "name": "Animal Smash",
+  "rating_average": 4,
+  "rating_count": 4,
+  "review_count": 2,
+  "reviews": [
+    {
+      "id": "1180924004660123",
+      "score": 1,
+      "review_title": "Claude?",
+      "review_description": "What even is this AI slop of a game.",
+      "date": 1798433557,
+      "review_helpful_count": 1,
+      "author_display_name": "Subn4utic4",
+      "author_alias": "Subn4utic4",
+      "developer_response": null
+    },
+    {
+      "id": "1545387035322622",
+      "score": 5,
+      "review_title": "Peak",
+      "review_description": "It's so peak but how do you spawn and change maps",
+      "date": 1797732359,
+      "review_helpful_count": 1,
+      "author_display_name": "troypro123",
+      "author_alias": "troypro123",
+      "developer_response": null
+    }
+  ],
+  "total": 2,
+  "sort": "helpful",
+  "ordering": [
+    "TOP"
+  ],
+  "pages_fetched": 1,
+  "fetched_at": "2026-12-31T12:10:13Z"
+}
