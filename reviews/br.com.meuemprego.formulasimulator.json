@@ -1,0 +1,171 @@
+{
+  "app_id": "1489186184284472",
+  "package_name": "br.com.meuemprego.formulasimulator",
+  "id_source": "known",
+  "status": "ok",
+  "status_message": null,
+  "name": "Formula Simulator",
+  "rating_average": 4.6923076923077,
+  "rating_count": 39,
+  "review_count": 11,
+  "reviews": [
+    {
+      "id": "2304838436743889",
+      "score": 5,
+      "review_title": "The best free game on Quest 3",
+      "review_description": "I thought a free racing game was too good to be true but this one really surprised me. \nThe controls are the most flexible with support for:\nmotion control steering\nthumbstick steering\nusing a gamepad\nUsing a Racing Wheel And Pedals!\n\nYes,  I used a USB C OTG cable and plugged my Fanatec CSL DD & CSL Elite V2 pedals and they worked including the buttons on my McLaren GT3 V2 wheel, for changing the view, activating DRS, Changing gear with the paddles etc.. Force Feedback is not working yet however. \nNote: You need your Fanatec pedals connected to the wheel base via the RJ11 cable for them to work\n\nThe graphics:\nThe cockpit is very high res, the objects ahead are a bit low res but I would say there's a good balance of graphics and the frame rate seems very high so theres a good sensation of speed. The frame rate in the side mirrors is low and choppy and may need optimization.\nThe handling:\nThis also surprised me. I was expecting it to be very arcadey but with pro difficulty I found it more challenging,.if you're not careful with the throttle you can spin out easily. The handling isn't as reslistic as simulator on PC but is decent for a standalone quest game.\nYou can practice, qualify and race against AI in the game, they are a bit tame I found so it would be nice to see more aggressive overtakes from them.\nThere is currently no damage so that would also be nice to see in an update. \n\nConclusion: this free game is an absolute mo brainer to get, I would highly recommend trying it out!",
+      "date": 1797982301,
+      "review_helpful_count": 39,
+      "author_display_name": "waveform",
+      "author_alias": "waveform",
+      "developer_response": {
+        "body": "Waveform, that tip about plugging the pedals into the wheelbase could save another driver a whole evening. Thank you for testing the buttons and paddles too, and for spelling out exactly what worked and what didn’t. I’ve noted the missing force feedback on your setup and the choppy mirrors. I also like your point about the AI. If you leave the door open under braking, you should have to worry about someone going for the gap!",
+        "date": 1798466456
+      }
+    },
+    {
+      "id": "30695366330066810",
+      "score": 5,
+      "review_title": "Omg this is the greatest VR racing game!",
+      "review_description": "Omg I just played the 2.0 beta and it fixes nearly everything.    How have you done this Renan, you haven't just built the best standalone VR racing game.  You might just have built the best standalone VR game ever!  Wow the beta 2.0 version is insainly good!",
+      "date": 1798689110,
+      "review_helpful_count": 6,
+      "author_display_name": "mnc808",
+      "author_alias": "mnc808",
+      "developer_response": {
+        "body": "Thank you so much for testing 2.0 and sharing your feedback! Hearing that the beta addresses so many of the issues makes all the work worthwhile. I’m looking forward to getting it into everyone’s hands once Meta approves it.",
+        "date": 1798643228
+      }
+    },
+    {
+      "id": "29606415025683054",
+      "score": 5,
+      "review_title": "Black magic graphics on Quest 3",
+      "review_description": "Don't know how they pulled this off. But after trying countless racing games on Quest 3 this is the first one with awesome graphics (for Quest 3) with smooth framerate, great anti-aliasing and without noticable LOD pop-ins. \n\nPhysics feel pretty good as well.\nRacing wheel support via USB-C adapter!\n\nI hope multiplayer and more tracks are coming to this game.\n\nGreat job so far!",
+      "date": 1798117412,
+      "review_helpful_count": 5,
+      "author_display_name": "Chris180",
+      "author_alias": "Chris180",
+      "developer_response": {
+        "body": "Chris, I love that you noticed the anti-aliasing and how the scenery comes into view. With a whole grid of cars in front of you, even a little shimmer on the edges can be distracting in VR. I’ll take “black magic” as a compliment! And both things on your wish list are in the works for 2.0, with online racing and 24 circuits in total. Thanks for taking such a close look!",
+        "date": 1798466256
+      }
+    },
+    {
+      "id": "1828587211759139",
+      "score": 4,
+      "review_title": "This is Imoressive, needs work",
+      "review_description": "I think the immersion of this sim is great, The feel, the sounds and look of the game are exceptionally good for quest 3. \nA few things let it down, which are having to keep your hands exactly in the right place in order to steer, and some of the scenery in the game looks epic in places, but certain points of the track look really bad and blocky looking. The parts where you drive next to the stadium for instance is amazing. And then the parts with trees and hills look like roblox graphics. It's a strange one. \nIf those issues were fixed, the multiplayer was added. I think this would be quite a compelling racing game to play on a regular basis.\nAt the moment it's just like a glorified tech demo.",
+      "date": 1798191403,
+      "review_helpful_count": 1,
+      "author_display_name": "Russ_Blake",
+      "author_alias": "Russ_Blake",
+      "developer_response": {
+        "body": "Russ, comparing the stadium section with the trees and hills really helped me picture what took you out of the race. I’ve been reworking the trees and hillsides, and I’ve made changes to help the wheel recover when it loses track of a controller. Glad the sound stood out to you too! And since you mentioned wanting a reason to keep coming back, I’m working on online racing for 2.0. Hope to see you on the grid!",
+        "date": 1798465922
+      }
+    },
+    {
+      "id": "1205621325748616",
+      "score": 5,
+      "review_title": "Amazing game",
+      "review_description": "This game seemed to look not so good but when I tell u this might be the best open wheel style game on the meta store believe me. Multiplayer would be absolutely great if they could add it this game is amazing.",
+      "date": 1798076587,
+      "review_helpful_count": 2,
+      "author_display_name": "whyoriginal",
+      "author_alias": "whyoriginal",
+      "developer_response": {
+        "body": "I’m glad you gave it a shot even though it didn’t grab you at first! It’s tricky to show what sitting in that cockpit feels like on a flat screen. I’ve got some good news for you, too. I’m working on multiplayer for 2.0. Can’t wait to see who makes it through the first corner cleanly 😄",
+        "date": 1798466268
+      }
+    },
+    {
+      "id": "1497288330140346",
+      "score": 4,
+      "review_title": "Good game but",
+      "review_description": "So for some reason I got into a race and I was in front and when I finished the race I said I got P 20 When I finished everybody came up behind and for some reason I was in the back",
+      "date": 1798570243,
+      "review_helpful_count": 0,
+      "author_display_name": "drDoom1830",
+      "author_alias": "drDoom1830",
+      "developer_response": {
+        "body": "Thanks for reporting this! We know about the issue where the race result can incorrectly show P20, and we're preparing an update to fix it. Sorry about the frustration, and thanks for giving the game a go!",
+        "date": 1798643116
+      }
+    },
+    {
+      "id": "1071762025961895",
+      "score": 5,
+      "review_title": "How's this free???",
+      "review_description": "Unbelievable for the platform. Thank you devs! Haven't delved deep yet, but I'm loving it.",
+      "date": 1798607228,
+      "review_helpful_count": 2,
+      "author_display_name": "aolawin",
+      "author_alias": "aolawin",
+      "developer_response": {
+        "body": "That really means a lot! I wanted Quest players to be able to experience proper formula racing without needing a PC. I’m glad you’re enjoying it already. There’s a lot more coming in 2.0!",
+        "date": 1798643204
+      }
+    },
+    {
+      "id": "1738231674488298",
+      "score": 5,
+      "review_title": "Awesome!",
+      "review_description": "Everything feels smooth and fast!",
+      "date": 1798224944,
+      "review_helpful_count": 4,
+      "author_display_name": "ChuckyFu",
+      "author_alias": "ChuckyFu",
+      "developer_response": {
+        "body": "“Smooth and fast” is exactly what I was hoping to hear, ChuckyFu! I’ve spent a lot of time chasing that feeling on the Quest. Thanks for making my day.",
+        "date": 1798465888
+      }
+    },
+    {
+      "id": "1549427251582696",
+      "score": 3,
+      "review_title": "Good game gets boring",
+      "review_description": "Boring",
+      "date": 1798480818,
+      "review_helpful_count": 0,
+      "author_display_name": "BATMANVRFS",
+      "author_alias": "BATMANVRFS",
+      "developer_response": {
+        "body": "Thanks for giving it a try! Formula Simulator 2.0 is now live, with 24 circuits, online races, the academy and career mode. I’d love for you to give it another chance and update your review if the new version changes your experience. Your honest feedback helps us improve!",
+        "date": 1798681588
+      }
+    },
+    {
+      "id": "1551621318030480",
+      "score": 5,
+      "review_title": "An absolute marvel of game making",
+      "review_description": "I’ve played a few f1 games on here but I love using my sim rig on x box playing f1 and they don’t compare.well what can I say… I saw a video of this game on YouTube so gave it a shot. IM HOOKED the level of detail in this game is absolutely shockingly good. The reflection of the light off the car and the whole game in general is amazing. Can’t believe this game is free and can’t wait to see where they go with it. I’m going to plug in my steering wheel to this immediately ( yes this is the first quest game I know to utilise normal wheel and pedals. You’ve got a standalone quest 3 multiplayer f1 game compatible with pedals and wheels…AMAZING. Even using the quest 3 controllers is really good and more than enough to be competitive .hand tracking is also great and the music is pumping",
+      "date": 1798674478,
+      "review_helpful_count": 1,
+      "author_display_name": "kevo123",
+      "author_alias": "kevo123",
+      "developer_response": null
+    },
+    {
+      "id": "1583218898213665",
+      "score": 5,
+      "review_title": "Can’t wait to play",
+      "review_description": "Reviews make me so exited for sim",
+      "date": 1798619764,
+      "review_helpful_count": 2,
+      "author_display_name": "MummyKate23",
+      "author_alias": "MummyKate23",
+      "developer_response": {
+        "body": "Thank you! I hope your first race lives up to the excitement. We have a big update with 24 circuits waiting for Meta’s approval, so there’s plenty more to look forward to. See you on the grid!",
+        "date": 1798643171
+      }
+    }
+  ],
+  "total": 11,
+  "sort": "helpful",
+  "ordering": [
+    "TOP"
+  ],
+  "pages_fetched": 1,
+  "fetched_at": "2026-12-31T12:00:01Z"
+}
