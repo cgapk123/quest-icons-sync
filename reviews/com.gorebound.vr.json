@@ -1,0 +1,53 @@
+{
+  "app_id": "2287524835125081",
+  "package_name": "com.gorebound.vr",
+  "id_source": "known",
+  "status": "ok",
+  "status_message": null,
+  "name": "Gorebound",
+  "rating_average": 3.6666666666667,
+  "rating_count": 6,
+  "review_count": 3,
+  "reviews": [
+    {
+      "id": "1536359806231184",
+      "score": 5,
+      "review_title": "The Gore Is Amazing",
+      "review_description": "Gore=the best I’ve seen",
+      "date": 1798662079,
+      "review_helpful_count": 0,
+      "author_display_name": "null.5",
+      "author_alias": "null.5",
+      "developer_response": null
+    },
+    {
+      "id": "1508045009061200",
+      "score": 1,
+      "review_title": "Terrible",
+      "review_description": "Bad game",
+      "date": 1798633944,
+      "review_helpful_count": 4,
+      "author_display_name": "bails.com",
+      "author_alias": "bails.com",
+      "developer_response": null
+    },
+    {
+      "id": "1553066941221868",
+      "score": 1,
+      "review_title": "My",
+      "review_description": "Ant man dies",
+      "date": 1798676446,
+      "review_helpful_count": 0,
+      "author_display_name": "carteryourlostis",
+      "author_alias": "carteryourlostis",
+      "developer_response": null
+    }
+  ],
+  "total": 3,
+  "sort": "helpful",
+  "ordering": [
+    "TOP"
+  ],
+  "pages_fetched": 1,
+  "fetched_at": "2026-12-31T12:21:39Z"
+}

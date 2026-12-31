@@ -1,0 +1,42 @@
+{
+  "app_id": "1504247369430538",
+  "package_name": "com.iz.burger.chef.cooking.simulator.vr",
+  "id_source": "known",
+  "status": "ok",
+  "status_message": null,
+  "name": "Burger Boss",
+  "rating_average": 2.3333333333333,
+  "rating_count": 3,
+  "review_count": 2,
+  "reviews": [
+    {
+      "id": "1541833825681024",
+      "score": 1,
+      "review_title": "No hand response",
+      "review_description": "Doesn't respond",
+      "date": 1798492611,
+      "review_helpful_count": 2,
+      "author_display_name": "Hlapietra",
+      "author_alias": "Hlapietra",
+      "developer_response": null
+    },
+    {
+      "id": "1459539720585892",
+      "score": 1,
+      "review_title": "The game is bad",
+      "review_description": "Bunzzz",
+      "date": 1798601734,
+      "review_helpful_count": 0,
+      "author_display_name": "shadow.the.hedgehog123",
+      "author_alias": "shadow.the.hedgehog123",
+      "developer_response": null
+    }
+  ],
+  "total": 2,
+  "sort": "helpful",
+  "ordering": [
+    "TOP"
+  ],
+  "pages_fetched": 1,
+  "fetched_at": "2026-12-31T12:23:03Z"
+}

@@ -1,0 +1,76 @@
+{
+  "app_id": "1379505045251374",
+  "package_name": "com.nerobeinteractive.dusty",
+  "id_source": "known",
+  "status": "ok",
+  "status_message": null,
+  "name": "Dusty: Mixed Reality Cleaning",
+  "rating_average": 4.8421052631579,
+  "rating_count": 19,
+  "review_count": 4,
+  "reviews": [
+    {
+      "id": "1545643927452381",
+      "score": 5,
+      "review_title": "So much fun",
+      "review_description": "This takes chore and makes it entertaining and fun.  I highly recommend it.  It really makes you want to get all the dust bunnies cleaned up.",
+      "date": 1797442750,
+      "review_helpful_count": 21,
+      "author_display_name": "Roomyplains",
+      "author_alias": "Roomyplains",
+      "developer_response": {
+        "body": "Thanks for the kind words! Reviews like this mean a lot. More updates are on the way!",
+        "date": 1797512118
+      }
+    },
+    {
+      "id": "1550744304788211",
+      "score": 5,
+      "review_title": "Such cool game",
+      "review_description": "Only reason why i like to vaccum now, Before i would just vaccum blindly and some areas wernt vaccumed so i would always step on some invisible sand. Since this, it would always allow me to visualise where i missed and floor felt much cleaner. havent stepped on any since, So worth it",
+      "date": 1797919941,
+      "review_helpful_count": 2,
+      "author_display_name": "dead_frequency92",
+      "author_alias": "dead_frequency92",
+      "developer_response": {
+        "body": "Thank you! Glad you found it useful.",
+        "date": 1797922603
+      }
+    },
+    {
+      "id": "1693155985935246",
+      "score": 4,
+      "review_title": "Cant align floor",
+      "review_description": "Floor is hovering at my waist.  Created second room which found floor accurately but its overlayed first floor.  So game has 2 floors.  Didn't see a way to clear floors altogether.  Rescans no work.  Restarted headset and app.  Still stuck with a stored floor at my waist, unusable.  Manual floor setting or at least way to clear all room data may fix.\n\nEdit...i got it to work. I didn't realize i had to unselected room with wrong floor.  Would recommend a way to clear rooms from within app",
+      "date": 1797967654,
+      "review_helpful_count": 1,
+      "author_display_name": "DubFitness",
+      "author_alias": "DubFitness",
+      "developer_response": {
+        "body": "Hi, thanks for the detailed report, and sorry about the floor trouble! Dusty doesn't store room scans, it uses the ones saved by your headset. It looks like the old scan is still there, which is why you see two floors.\n\nYou can remove it in the headset's system settings (not in Dusty): open Settings > Environment setup > Space setup, delete only the old room with the wrong floor, then restart Dusty.\n\nIf that doesn't help, write to us at nerobe.interactive@gmail.com and we'll gladly help!",
+        "date": 1797965922
+      }
+    },
+    {
+      "id": "1513096647695190",
+      "score": 4,
+      "review_title": "Fun",
+      "review_description": "Fun to use, only thing I would want is just for there to be a broom option in tools, it would be amazing",
+      "date": 1797790490,
+      "review_helpful_count": 3,
+      "author_display_name": "ednasty5000",
+      "author_alias": "ednasty5000",
+      "developer_response": {
+        "body": "Thank you for the feedback! Although brooms aren't officially supported yet, many users have reported that theirs are tracked quite well. We plan to add official support in a future update, and it's already in development!",
+        "date": 1797793639
+      }
+    }
+  ],
+  "total": 4,
+  "sort": "helpful",
+  "ordering": [
+    "TOP"
+  ],
+  "pages_fetched": 1,
+  "fetched_at": "2026-12-31T12:26:22Z"
+}
